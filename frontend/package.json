@@ -48,7 +48,7 @@
   "devDependencies": {
     "axios": "^0.24.0",
     "prettier": "^2.5.0",
-    "react-router-dom": "^6.0.2",
+    "react-router-dom": "^6.30.3",
     "semantic-ui-react": "^2.0.4"
   }
 }
